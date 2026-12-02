@@ -257,7 +257,7 @@ const Home = () => {
                 </div>
                 <h3 className="text-lg font-semibold text-white mb-3 text-center">Corporate Training</h3>
                 <p className="text-purple-100 text-sm mb-4 text-center leading-relaxed min-h-[4.5rem] flex items-center justify-center">
-                  Customized security training programs for enterprise teams and organizations
+                  AI-era cyber awareness, safe AI usage, and AWS &amp; Azure cloud training for enterprise teams
                 </p>
                 <div className="text-center mt-2">
                   <Link to="/services/corporate-training" className="inline-flex items-center gap-1 text-purple-200 text-sm font-medium hover:text-white transition-colors">
@@ -574,7 +574,7 @@ const Home = () => {
                   </button>
                   <div className={expandedFaq === 4 ? "px-6 transition-all duration-300 py-4 opacity-100" : "px-6 transition-all duration-300 max-h-0 opacity-0 overflow-hidden"}>
                     <p className="text-gray-600">
-                      Yes, we provide customized corporate training programs tailored to your organization's specific needs. Our trainers can conduct sessions at your premises or online.
+                      Yes, we provide customized corporate training programs covering AI-focused cybersecurity awareness (safe AI usage, phishing, data protection) and hands-on AWS &amp; Azure cloud mastery in low-fatigue 60–90 min or full-day offline/online formats.
                     </p>
                   </div>
                 </div>

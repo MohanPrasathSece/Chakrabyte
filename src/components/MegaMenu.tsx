@@ -116,9 +116,9 @@ const MegaMenu: React.FC<MegaMenuProps> = ({ isOpen, onClose, type }) => {
         {
           title: 'Corporate Training',
           path: '/services/corporate-training',
-          description: 'Customized cybersecurity training for organizations',
-          duration: 'Custom',
-          format: 'On-site/Online',
+          description: 'AI cyber awareness, safe AI usage & AWS/Azure cloud training',
+          duration: '60-90m / 4-6h',
+          format: 'Offline/Online',
           image: '/service-corporate-training.webp'
         },
         {

@@ -15,7 +15,7 @@ const Services = () => {
     },
     {
       title: "Corporate Training",
-      description: "Customized security training programs for enterprise teams and organizations",
+      description: "AI-focused cyber awareness, safe AI usage, and dual-platform AWS & Azure cloud training for teams",
       icon: Users,
       link: "/services/corporate-training",
     },

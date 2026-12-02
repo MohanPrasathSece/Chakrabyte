@@ -378,7 +378,7 @@ const Contact = () => {
                   </button>
                   <div className={`px-6 transition-all duration-300 ${expandedFaq === 4 ? 'py-4 opacity-100' : 'max-h-0 opacity-0 overflow-hidden'}`}>
                     <p className="text-gray-600">
-                      Yes, we provide customized corporate training programs tailored to your organization's specific needs. Our trainers can conduct sessions at your premises or online.
+                      Yes, we provide customized corporate training programs covering AI-focused cybersecurity awareness (safe AI usage, phishing, data protection) and hands-on AWS &amp; Azure cloud mastery in 60–90 min modular or full-day offline/online formats.
                     </p>
                   </div>
                 </div>

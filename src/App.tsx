@@ -148,6 +148,23 @@ const getSEOConfig = (pathname: string) => {
         }
       ]
     },
+    '/services/corporate-training': {
+      title: 'Corporate Cybersecurity & Cloud Training - Safe AI & AWS/Azure',
+      description: 'Structured corporate cybersecurity awareness programs with a focus on safe AI usage, phishing defense, and hands-on AWS & Azure cloud mastery for enterprise teams.',
+      keywords: 'corporate cybersecurity training, safe AI usage training, AI cyber awareness, AWS Azure corporate training, employee security awareness',
+      structuredData: [
+        {
+          '@context': 'https://schema.org',
+          '@type': 'Service',
+          name: 'Corporate Cybersecurity & Cloud Training',
+          description: 'Practitioner-led corporate cybersecurity awareness, safe AI usage, and AWS & Azure cloud training programs',
+          provider: {
+            '@type': 'Organization',
+            name: 'Chakrabyte Security'
+          }
+        }
+      ]
+    },
     '/contact': {
       title: 'Contact Chakrabyte Security - Cybersecurity Training & Consulting',
       description: 'Get in touch with Chakrabyte Security for cybersecurity training, consulting, and VAPT services. Expert guidance for your security needs.',
