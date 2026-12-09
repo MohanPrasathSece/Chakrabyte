@@ -57,7 +57,7 @@ const Courses = () => {
     // BEGINNER COURSES
     {
       title: "Security+",
-      description: "Fundamental course for freshers or individuals looking establish a foundation for a career in cybersecurity and want to get core knowledge and understanding required to handle basic infosec job roles",
+      description: "Aligned with Security+ V8 (SY0-801): master Zero Trust, AI-related risk identification, cloud/hybrid defense, security operations, and GRC.",
       duration: "8 Weeks",
       level: "Beginner",
       category: "Beginner",
@@ -78,7 +78,7 @@ const Courses = () => {
     // INTERMEDIATE COURSES
     {
       title: "CySA+",
-      description: "Course focussed on security analysts on who have basic understanding and experience in cyber security and want to get hands on few concepts and upskill from their current security concepts understanding.",
+      description: "Aligned with CySA+ V4 (CS0-004): detect, analyze, and respond to threats using SIEM/EDR, vulnerability management, AI in SecOps, and MITRE ATT&CK.",
       duration: "10 Weeks",
       level: "Intermediate",
       category: "Intermediate",

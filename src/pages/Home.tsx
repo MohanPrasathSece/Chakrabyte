@@ -54,17 +54,17 @@ const Home = () => {
   const featuredCourses = [
     {
       title: "CySA+",
-      description: "Course focussed on individuals on who have basic understanding in cyber security and want to get hands on few concepts and upskill from their current security concepts understanding.",
-      duration: "8 Weeks",
-      level: "Beginner",
-      students: "800+",
+      description: "Aligned with CySA+ V4 (CS0-004): threat detection, SIEM/EDR monitoring, vulnerability management, AI in SecOps, and incident response.",
+      duration: "10 Weeks",
+      level: "Intermediate",
+      students: "600+",
       image: cysaPlusImg,
       link: "/courses/cysa-plus",
     },
     {
       title: "Security+",
-      description: "Comprehensive security certification covering essential skills for network security and risk management",
-      duration: "10 Weeks",
+      description: "Aligned with Security+ V8 (SY0-801): layered controls, Zero Trust, AI risks, security operations, and GRC fundamentals.",
+      duration: "8 Weeks",
       level: "Beginner",
       students: "1200+",
       image: securityPlusImg,
@@ -398,8 +398,8 @@ const Home = () => {
                   <Award className="w-8 h-8 text-white" />
                 </div>
                 <div className="text-purple-200 text-xs font-semibold uppercase tracking-wider mb-2">CompTIA</div>
-                <h3 className="font-bold text-white text-lg mb-1">Security+</h3>
-                <p className="text-white/70 text-sm mb-3">Security Fundamentals</p>
+                <h3 className="font-bold text-white text-lg mb-1">Security+ V8</h3>
+                <p className="text-white/70 text-sm mb-3">SY0-801 Preparation</p>
               </div>
             </div>
 
@@ -424,8 +424,8 @@ const Home = () => {
                   <Shield className="w-8 h-8 text-white" />
                 </div>
                 <div className="text-purple-200 text-xs font-semibold uppercase tracking-wider mb-2">CompTIA</div>
-                <h3 className="font-bold text-white text-lg mb-1">CySA+</h3>
-                <p className="text-white/70 text-sm mb-3">Cybersecurity Analyst+</p>
+                <h3 className="font-bold text-white text-lg mb-1">CySA+ V4</h3>
+                <p className="text-white/70 text-sm mb-3">CS0-004 Preparation</p>
               </div>
             </div>
 
