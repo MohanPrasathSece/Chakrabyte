@@ -398,7 +398,7 @@ const Home = () => {
                   <Award className="w-8 h-8 text-white" />
                 </div>
                 <div className="text-purple-200 text-xs font-semibold uppercase tracking-wider mb-2">CompTIA</div>
-                <h3 className="font-bold text-white text-lg mb-1">Security+ V8</h3>
+                <h3 className="font-bold text-white text-lg mb-1">Security+</h3>
                 <p className="text-white/70 text-sm mb-3">SY0-801 Preparation</p>
               </div>
             </div>
@@ -424,7 +424,7 @@ const Home = () => {
                   <Shield className="w-8 h-8 text-white" />
                 </div>
                 <div className="text-purple-200 text-xs font-semibold uppercase tracking-wider mb-2">CompTIA</div>
-                <h3 className="font-bold text-white text-lg mb-1">CySA+ V4</h3>
+                <h3 className="font-bold text-white text-lg mb-1">CySA+</h3>
                 <p className="text-white/70 text-sm mb-3">CS0-004 Preparation</p>
               </div>
             </div>

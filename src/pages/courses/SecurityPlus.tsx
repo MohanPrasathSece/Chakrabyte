@@ -147,7 +147,7 @@ const SecurityPlus = () => {
               <div className="flex flex-wrap items-center gap-2 mb-6">
                 <div className="inline-flex items-center gap-2 bg-white/15 backdrop-blur-sm rounded-full px-4 py-1.5 border border-white/20">
                   <Shield className="w-4 h-4" />
-                  <span className="text-sm font-medium">CompTIA Security+ V8</span>
+                  <span className="text-sm font-medium">CompTIA Security+</span>
                 </div>
                 <Badge className="bg-white text-primary hover:bg-white font-semibold px-3 py-1 rounded-full">
                   SY0-801
@@ -155,7 +155,7 @@ const SecurityPlus = () => {
               </div>
 
               <h1 className="font-heading text-4xl md:text-6xl font-bold mb-6 animate-float">
-                Security+ (V8)
+                Security+
               </h1>
 
               <p className="text-lg md:text-xl text-white/90 mb-8 leading-relaxed">
@@ -261,7 +261,7 @@ const SecurityPlus = () => {
           <div className="max-w-5xl mx-auto">
             <div className="text-center mb-12">
               <h2 className="font-heading text-3xl md:text-4xl font-bold mb-3">
-                Security+ (V8) Exam Objectives &amp; Modules
+                Security+ Exam Objectives &amp; Modules
               </h2>
               <p className="text-muted-foreground max-w-2xl mx-auto">
                 Structured directly around the 5 weighted domains of the CompTIA Security+ V8 (SY0-801) certification exam
@@ -344,7 +344,7 @@ const SecurityPlus = () => {
         <div className="container mx-auto px-4">
           <div className="max-w-4xl mx-auto text-center">
             <h2 className="font-heading text-3xl md:text-4xl font-bold mb-4">
-              Start Your Security+ V8 Journey Today
+              Start Your Security+ Journey Today
             </h2>
             <p className="text-lg mb-8 opacity-90">
               Build practical skills across Zero Trust, AI threats, security operations, and prepare for SY0-801

@@ -132,7 +132,7 @@ const getSEOConfig = (pathname: string) => {
       ]
     },
     '/courses/security-plus': {
-      title: 'CompTIA Security+ V8 (SY0-801) Certification Training',
+      title: 'CompTIA Security+ (SY0-801) Certification Training',
       description: 'Prepare for CompTIA Security+ V8 (SY0-801) with hands-on labs covering Zero Trust, AI security risks, cloud/hybrid defense, security operations, and GRC.',
       keywords: 'CompTIA Security+ V8, SY0-801, cybersecurity certification, Zero Trust, AI security risks, security operations',
       structuredData: [
@@ -149,7 +149,7 @@ const getSEOConfig = (pathname: string) => {
       ]
     },
     '/courses/cysa-plus': {
-      title: 'CompTIA CySA+ V4 (CS0-004) Certification Training',
+      title: 'CompTIA CySA+ (CS0-004) Certification Training',
       description: 'Master threat detection, SIEM/EDR analysis, vulnerability management, AI in SecOps, and incident response aligned with CompTIA CySA+ V4 (CS0-004).',
       keywords: 'CompTIA CySA+ V4, CS0-004, cybersecurity analyst, SIEM, EDR, vulnerability management, incident response, AI in SecOps',
       structuredData: [
